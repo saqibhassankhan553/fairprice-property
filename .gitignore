@@ -1,0 +1,11 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pyc
+.DS_Store
+
+data/raw/
+data/clean/
+/fairprice-property/
+*.lnk
+docs/*.docx
