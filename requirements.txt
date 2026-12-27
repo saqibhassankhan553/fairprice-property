@@ -1,8 +1,6 @@
+streamlit==1.66.1
 pandas
 numpy
-matplotlib
-seaborn
 scikit-learn
-jupyter
-streamlit
 joblib
+altair
